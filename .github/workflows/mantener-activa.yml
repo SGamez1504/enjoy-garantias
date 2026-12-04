@@ -2,7 +2,9 @@ name: Mantener Supabase activo
 
 on:
   schedule:
-    - cron: '17 14 * * 1,4' # lunes y jueves
+    # Cada 6 horas: dos consultas por semana no bastaron para que Supabase
+    # contara el proyecto como activo (aviso de suspensión del 2026-12-04).
+    - cron: '17 */6 * * *'
   workflow_dispatch: # permite correrla a mano desde la pestaña Actions
 
 permissions:

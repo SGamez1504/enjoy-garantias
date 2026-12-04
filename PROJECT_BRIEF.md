@@ -53,7 +53,7 @@ Desde Devuelto, Reposición y Cambio sigue **Entregar**.
 | `supabase/migraciones/` | Cambios para el proyecto existente, en orden (`002`…`004` ya aplicadas) |
 | `tests/schema.test.mjs` | Pruebas de reglas y permisos en Postgres embebido (`npm test`) |
 | `tests/demo-*.js(mjs)` | Demo local con base falsa en memoria (`npm run demo`, contraseña `demo`) |
-| `.github/workflows/mantener-activa.yml` | Consulta lunes y jueves para que el plan gratis no pause Supabase |
+| `.github/workflows/mantener-activa.yml` | Consulta cada 6 horas para que el plan gratis no pause Supabase (no garantizado: ver decisiones abiertas) |
 
 ## Cómo cambiar la base de datos
 1. Editar `supabase/schema.sql` y crear `supabase/migraciones/00N_*.sql` (solo cambios aditivos; constraints nuevas sobre datos existentes con `not valid`).
@@ -70,6 +70,7 @@ Desde Devuelto, Reposición y Cambio sigue **Entregar**.
 
 ## Decisiones abiertas
 - [ ] Respaldos: el plan gratis no los incluye; definir exportación periódica o plan pago.
+- [ ] Pausa del plan gratis: el 2026-12-04 llegó un aviso de suspensión pese a la consulta de lunes y jueves (sin uso real desde el 2026-11-27). Se pasó a cada 6 horas; si vuelve a llegar, la solución segura es el plan Pro.
 - [ ] ¿NIT u otros datos legales en la constancia?
 - [ ] ¿Limitar quién puede eliminar casos? Hoy cualquier usuario con sesión puede, sin registro de quién lo hizo.
 - [ ] Probar el flujo completo en un celular físico (cámara, PDF, descarga de la constancia).
